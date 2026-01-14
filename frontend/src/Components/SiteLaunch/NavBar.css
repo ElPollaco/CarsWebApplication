@@ -1,0 +1,17 @@
+.navbar {
+  margin-bottom: 2rem;
+}
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+.navbar-nav .nav-link {
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+.navbar-nav .nav-link.active {
+  font-weight: 700;
+}
+.navbar-toggler {
+  border: none;
+}

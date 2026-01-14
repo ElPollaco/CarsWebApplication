@@ -1,0 +1,7 @@
+.error-name{
+    font-size: 5em;
+    font-weight: bold;
+    color: #d12c07;
+    text-shadow: 0.5px 0.5px 2px black;
+    margin-bottom: 20px;
+}

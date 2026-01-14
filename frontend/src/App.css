@@ -1,0 +1,30 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+#app-container {
+  background-color: #d6e2ec;
+}
+
+.container h1 {
+  font-weight: 600;
+  color: #212529;
+  margin-bottom: 1rem;
+}
+
+.list-group-item h5 {
+  font-size: 1.05rem;
+}
+
+.alert {
+  margin-top: 20px;
+}
+
+.btn {
+  margin-right: 10px;
+}
+
+.container {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}

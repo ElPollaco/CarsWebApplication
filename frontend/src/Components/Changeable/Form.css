@@ -1,0 +1,37 @@
+/* Car edit form styles */
+.car-form {
+	max-width: 900px;
+	margin: 1rem auto;
+	padding: 1rem;
+	background-color: #fff;
+	border-radius: .375rem;
+	box-shadow: 0 1px 3px rgba(0,0,0,.05);
+}
+
+.car-form label {
+	display: block;
+	font-weight: 600;
+	margin-top: .5rem;
+}
+
+.car-form input,
+.car-form select,
+.car-form textarea {
+	display: block;
+	width: 100%;
+	padding: .45rem .6rem;
+	border: 1px solid #ced4da;
+	border-radius: .25rem;
+	margin-top: .25rem;
+	margin-bottom: .75rem;
+	box-sizing: border-box;
+}
+
+.car-form .btn {
+	margin-right: 0.5rem;
+}
+
+.car-form hr {
+	margin: 1rem 0;
+}
+
